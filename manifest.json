@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "oma.chip",
+  "name": "Chip",
+  "version": "1.0.0",
+  "author": "nmlit",
+  "license": "MIT",
+  "description": "Spela Ericade Radio (radio.ericade.net) med ett klick i Omarchy-baren.",
+  "kinds": ["service", "bar-widget"],
+  "keepLoaded": true,
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Chip",
+    "description": "Klick spelar/stoppar strömmen. Röd ikon = spelar, vit = av.",
+    "category": "Media",
+    "defaultSection": "right",
+    "allowMultiple": false
+  }
+}
